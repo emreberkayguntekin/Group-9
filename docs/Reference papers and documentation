@@ -1,1 +1,11 @@
+## References
+
+1. **Gonzalez, R. C., & Woods, R. E. (2018).** *Digital Image Processing* (4th ed.). Pearson. [Link](https://www.pearson.com/en-us/subject-catalog/p/digital-image-processing/P200000003224)
+2. **Zhang, T. Y., & Suen, C. Y. (1984).** A fast parallel algorithm for thinning digital patterns. *Communications of the ACM*, 27(3), 236–239. [DOI](https://doi.org/10.1145/357994.358023)
+3. **Serra, J. (1982).** *Image Analysis and Mathematical Morphology*. Academic Press. [Link](https://www.sciencedirect.com/book/9780126372403/image-analysis-and-mathematical-morphology)
+4. **Soille, P. (2003).** *Morphological Image Analysis: Principles and Applications* (2nd ed.). Springer. [DOI](https://doi.org/10.1007/978-3-662-05088-0)
+5. **Haralick, R. M., & Shapiro, L. G. (1992).** *Computer and Robot Vision* (Vol. 1). Addison-Wesley. [ACM DL](https://dl.acm.org/doi/book/10.5555/573192)
+6. **Lam, L., Lee, S.-W., & Suen, C. Y. (1992).** Thinning methodologies—A comprehensive survey. *IEEE Transactions on Pattern Analysis and Machine Intelligence*, 14(9), 869–885. [DOI](https://doi.org/10.1109/34.161346)
+7. **Guo, Z., & Hall, R. W. (1989).** Parallel thinning with two-subiteration algorithms. *Communications of the ACM*, 32(3), 359–373. [DOI](https://doi.org/10.1145/62065.62074)
+8. **Rosenfeld, A., & Kak, A. C. (1982).** *Digital Picture Processing* (2nd ed., Vol. 2). Academic Press. [Link](https://www.sciencedirect.com/book/9780125973021/digital-picture-processing)
 
